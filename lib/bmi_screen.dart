@@ -1,5 +1,5 @@
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'bmi_result_screen.dart';
 
 class BmiScreen extends StatefulWidget {
